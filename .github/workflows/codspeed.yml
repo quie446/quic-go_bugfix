@@ -24,7 +24,7 @@ jobs:
           go-version: "1.27.x"
           check-latest: true
       - name: Run the benchmarks
-        uses: CodSpeedHQ/action@373d6868929f444bc08d901fd0eb0ad52a8875ea # v5.2.1
+        uses: CodSpeedHQ/action@ca909ca8b60401c041f627a1d9117aa90dce9524 # v5.8.1
         with:
           mode: walltime
           run: go test -run=^$ -bench=. ./integrationtests/self
